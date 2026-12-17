@@ -1,0 +1,71 @@
+{
+  "schema": "ffta-missions-1",
+  "missions": {
+    "0015": {
+      "name": "The Bounty",
+      "reward_item_1": "random_mythril",
+      "reward_item_2": "random_mythril"
+    },
+    "0104": {
+      "name": "Fiend Run",
+      "reward_item_1": "random_mythril"
+    },
+    "0105": {
+      "name": "Clan Roundup",
+      "reward_item_1": "random_mythril",
+      "reward_item_2": "random_mythril"
+    },
+    "0106": {
+      "name": "Wyrms Awaken",
+      "reward_item_1": "random_mythril",
+      "reward_item_2": "random_mythril"
+    },
+    "0107": {
+      "name": "Yellow Powerz",
+      "reward_item_1": "random_mythril"
+    },
+    "0108": {
+      "name": "Blue Geniuses",
+      "reward_item_1": "random_mythril"
+    },
+    "0109": {
+      "name": "Brown Rabbits",
+      "reward_item_1": "random_mythril"
+    },
+    "0112": {
+      "name": "Stolen Scoop",
+      "reward_item_1": "random_mythril"
+    },
+    "0113": {
+      "name": "Smuggle Bust",
+      "reward_item_2": "random_mythril"
+    },
+    "0114": {
+      "name": "Resistance",
+      "reward_item_1": "random_mythril",
+      "reward_item_2": "random_mythril"
+    },
+    "0117": {
+      "name": "Poachers",
+      "reward_item_2": "random_mythril"
+    },
+    "0118": {
+      "name": "Snow Fairy",
+      "reward_item_1": "random_mythril"
+    },
+    "0119": {
+      "name": "Revenge",
+      "reward_item_1": "random_mythril",
+      "reward_item_2": "random_mythril"
+    },
+    "0120": {
+      "name": "Retrieve Mail!",
+      "reward_item_1": "random_mythril"
+    },
+    "0121": {
+      "name": "A Challenge",
+      "reward_item_1": "random_mythril",
+      "reward_item_2": "random_mythril"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+id = "mythril-clans"
+api = 2
+name = "Mythril Clans"
+version = "0.9"
+description = "Beta. Every clan beaten on the world map leaves a Mythril weapon instead of a random item"
+changes = ["items", "missions"]
+source = "https://github.com/DragonautMk/ffta-mythril-clans"
+
+[[options]]
+id = "pub"
+name = "Clan missions of the pub"
+choices = [
+    { id = "original", name = "Original rewards" },
+    { id = "mythril", name = "Mythril instead of random items" },
+]
