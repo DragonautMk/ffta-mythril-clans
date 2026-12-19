@@ -39,3 +39,7 @@ You need your own European copy of the game.
 
 It sets `clan_battles` in `data/random_items.json` and, if you choose so, rewards in `data/missions.json`. If another mod changes the same
 values, the later one in the list wins.
+
+## License
+
+[MIT](LICENSE). It covers the files of this mod, not Final Fantasy Tactics Advance, which belongs to Square Enix.
